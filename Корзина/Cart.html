@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link type="image/x-icon" rel="shortcut icon" href="../Image/2025-07-13_20-03-25.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="modal.css">
+    <title>Корзина</title>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Dark<span>Style</span></a>
+        <nav>
+            <ul>
+                <li><a href="../Регестрация/Вход.html">Войти</a></li>
+                <li>|</li>
+                <li><a href="../Регестрация/register.html">Зарегестрироваться</a></li>
+                <li><a href="../index.html">Главная</a></li>
+                <li>
+                    <div class="dropdown">
+                        <button class="dropdown-button">Выберите категорию</button>
+                        <div class="dropdown-content">
+                            <a href="#" data-category="all">Все товары</a>
+                            <a href="#" data-category="electronics">Клавиатуры</a>
+                            <a href="#" data-category="clothing">Аудио</a>
+                            <a href="#" data-category="books">Мыши</a>
+                            <a href="#" data-category="monitors">Мониторы</a>
+                            <a href="#" data-category="laptops">Ноутбуки</a>
+                            <a href="#" data-category="gadgets">Гаджеты</a>
+                            <a href="#" data-category="headphones">Наушники</a>
+                            <a href="#" data-category="cases">Корпусы</a>
+                            <a href="#" data-category="microphones">Микрофоны</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="../О нас/about.html">О нас</a></li>
+                <li><a href="#">Корзина</a></li>
+                <li>
+                    <a href="#" class="cart-icon" id="cart-toggle">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<main>
+    <div class="cart-container">
+        <h1>Ваша корзина</h1>
+        <div id="cart-items">
+            <!-- Товары будут добавляться сюда -->
+        </div>
+        <div class="cart-total">
+            Итого: <span id="total-price">0</span> руб.
+        </div>
+<div id="cart-counter"><div>
+    <div id="cart-summary">
+      <h2>Итого: <span id="cart-total">0</span>₽</h2>  <!-- Здесь будут отображаться товары из корзины -->
+      <button id="checkout-btn" class="checkout-btn">Оформить заказ</button>
+    </div>
+
+    
+     <div id="order-modal" class="model">
+    <div class="modal-content">
+      <h2>Оформление заказа</h2>
+      <form id ="order-form">
+        <input type="text" name="name" placeholder="Ваше имя">
+        <input type="tel" name="phone" placeholder="Телефон">
+        <input type="email" name="email" placeholder="Email">
+        <button type="submit" onclick="zakaz()">Заказать</button>
+        <button id="go">Продолжить покупки</button>
+
+      </form>
+    </div>
+  </div>
+</main>
+    <script src="Cart.js"></script>
+    <script src="../script.js"></script>
+    
+</body>
+</html>
